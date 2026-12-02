@@ -1,9 +1,9 @@
 {
-  "status": "completed",
-  "phase": "Cloud Ping Filter Complete",
-  "progress": "100%",
-  "alive_count": 25954,
-  "total_raw": 175092,
-  "elapsed_sec": 174,
-  "timestamp": 1795260379
+  "status": "running",
+  "phase": "Reading Subscriptions",
+  "progress": "0%",
+  "alive_count": 0,
+  "total_raw": 0,
+  "elapsed_sec": 0,
+  "timestamp": 1796220126
 }
