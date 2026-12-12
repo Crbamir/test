@@ -1,9 +1,9 @@
 {
   "status": "running",
-  "phase": "Phase 2: TCP Check (Round 2/2)",
-  "progress": "TCP R2/2: 80% (25894 active)",
-  "alive_count": 0,
+  "phase": "Uploading Ping-Checked List",
+  "progress": "TCP 2-Round: 100% (25907 active)",
+  "alive_count": 25907,
   "total_raw": 177987,
-  "elapsed_sec": 152,
-  "timestamp": 1797080921
+  "elapsed_sec": 177,
+  "timestamp": 1797080945
 }
