@@ -1,9 +1,9 @@
 {
-  "status": "running",
-  "phase": "Uploading Ping-Checked List",
-  "progress": "TCP 2-Round: 100% (25907 active)",
+  "status": "completed",
+  "phase": "Cloud Ping Filter Complete",
+  "progress": "100%",
   "alive_count": 25907,
   "total_raw": 177987,
-  "elapsed_sec": 177,
-  "timestamp": 1797080945
+  "elapsed_sec": 182,
+  "timestamp": 1797080950
 }
