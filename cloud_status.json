@@ -1,9 +1,9 @@
 {
   "status": "running",
-  "phase": "Static Deduplication",
-  "progress": "10%",
+  "phase": "Phase 2: TCP Check (Round 1/2)",
+  "progress": "15%",
   "alive_count": 0,
   "total_raw": 188156,
-  "elapsed_sec": 5,
-  "timestamp": 1797589704
+  "elapsed_sec": 9,
+  "timestamp": 1797589708
 }
